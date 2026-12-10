@@ -1,0 +1,376 @@
+{
+  "version": "1.0.0rc1",
+  "status": "private_review_publication_candidate_not_full_acceptance",
+  "files": [
+    {
+      "path": ".github/workflows/tests.yml",
+      "sha256": "84228e6c88658352a613d4f1c20fe7fb878d2192627b66a79a5c56a47259cf70",
+      "bytes": 599
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "192bfdfa9aca1e8e2a18bd4b2ab9e9a6fb8008c4de0c551601e37398df5575b5",
+      "bytes": 315
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "d449f384512228a4b38e523200aaaf4891dc65967863a231a01bd328aee11360",
+      "bytes": 4100
+    },
+    {
+      "path": "HANDOVER.md",
+      "sha256": "1ecd3a0fefe532e36dd55490bf32923a2542cf8a464964edbf7ae30348375366",
+      "bytes": 8051
+    },
+    {
+      "path": "PROJECT_CHARTER.md",
+      "sha256": "563947c8d450d0f80c859a1b5907f74c8a16a738fcec6e5170bd06373c638493",
+      "bytes": 1726
+    },
+    {
+      "path": "README.md",
+      "sha256": "652fb4ec4e5cd3d07b333bd3f6a848eb79d1f42f20ddebcb6fb1b817af8f0884",
+      "bytes": 4850
+    },
+    {
+      "path": "ROADMAP.md",
+      "sha256": "9d5fd1a746a8f6947673501725117b1985fa2710d4e2234accc3d32f73993657",
+      "bytes": 3200
+    },
+    {
+      "path": "docs/AGENT.md",
+      "sha256": "9154319d63b9bd1de1ac3db523101dd148141bc019fc1fab6841d51980586cbc",
+      "bytes": 4027
+    },
+    {
+      "path": "docs/BASELINE_PENDING.md",
+      "sha256": "c18e800841bb5a3fe10c8ebdb717fff12f2df148ad62aef82c918213c563ce89",
+      "bytes": 1453
+    },
+    {
+      "path": "docs/CASE_REPORT.md",
+      "sha256": "f67fbf3e26d2138d335b31f3556fcb7ffc60d403e1cbc0d2ccf8372d0eba0545",
+      "bytes": 2704
+    },
+    {
+      "path": "docs/COMPARATIVE_PROTOCOL.md",
+      "sha256": "fd143fe0517f944fe0e14e6e38dd92047c1ec276f4eccefa6982f60b9cd2d6f6",
+      "bytes": 1926
+    },
+    {
+      "path": "docs/DATA_SCHEMA.md",
+      "sha256": "353c3bdc6d5716534e0446789f21765410432e2c24b1fcf2f725afe558fe8f0e",
+      "bytes": 2954
+    },
+    {
+      "path": "docs/DECISIONS.md",
+      "sha256": "5b4260c83627d1db5bacb9591b5f1680c431861150940e4ac20bde807c353c44",
+      "bytes": 3501
+    },
+    {
+      "path": "docs/EVALUATION.md",
+      "sha256": "345873bee1f8ab44acae608d5971d1211e669a6159e239ed8dfca3c2df9fd80f",
+      "bytes": 4116
+    },
+    {
+      "path": "docs/FINAL_ACCEPTANCE.md",
+      "sha256": "d05fd45ffa51bcc1e7c81725ea7427954b91b391a124b19c432bb8c801ce587c",
+      "bytes": 4213
+    },
+    {
+      "path": "docs/HYDROGEL.md",
+      "sha256": "fc72bb0b2d946a13a685660a464eef228ee8753c172e93423655be6460636b81",
+      "bytes": 3381
+    },
+    {
+      "path": "docs/HYDROGEL_REPLAY.md",
+      "sha256": "57fbf8aa354a6a5ce2ea8e4af0f1f43c5b98d6616a9825073c6e55d4807c9048",
+      "bytes": 4304
+    },
+    {
+      "path": "docs/OPTICAL_DESIGN.md",
+      "sha256": "6ecb89e4240862ac3c3eee27769e6a4e4d792c31c4104862b17da3f6cc01c743",
+      "bytes": 3444
+    },
+    {
+      "path": "docs/OPTICS.md",
+      "sha256": "4778e460ab4fc829928f4e3a1431961e8cb3390f878172424dc2bd779360c9b5",
+      "bytes": 2897
+    },
+    {
+      "path": "docs/PUBLICATION_CHECKLIST.md",
+      "sha256": "5265e8721f7688dff0253a9d901152ea0bf5fca6b3be95dbdbed23bf5ea85615",
+      "bytes": 2447
+    },
+    {
+      "path": "docs/README_HISTORY_v0_8_0.md",
+      "sha256": "cb0c90af3622f47fc7da04a4ad468b9c56eb99b7b8dbef2830656fa68e3e67cb",
+      "bytes": 10491
+    },
+    {
+      "path": "docs/README_RC1_ORIGINAL.md",
+      "sha256": "1d774a30057035d24c83b7255e42598bba2485032cda58251f6c2f0575b7a4ce",
+      "bytes": 4595
+    },
+    {
+      "path": "docs/WORKBENCH.md",
+      "sha256": "1bad5ac0a6ed4bff0c4497fd32862a01addcc3d4642f1c0a133051a0b3597881",
+      "bytes": 5775
+    },
+    {
+      "path": "examples/agent_evidence.json",
+      "sha256": "f8207dce2aba20bb48f27de09f464cae5cfb80d6bbe04a42f4acb2933ec1ded3",
+      "bytes": 154
+    },
+    {
+      "path": "examples/agent_hydrogel.json",
+      "sha256": "b48f955bc971b5d1dad35cc45db34c2f14783664d646ede5426ca097158d5422",
+      "bytes": 86
+    },
+    {
+      "path": "examples/agent_mgf2_bk7.json",
+      "sha256": "a8ecd9691580e5054fb758d0168172cb3638d5f7231000dc96cc4eb6a8690509",
+      "bytes": 1030
+    },
+    {
+      "path": "examples/agent_mgf2_infeasible.json",
+      "sha256": "eea34dd732336876272c6515f72cf7be575988fe8e85a119c039b838a07f1178",
+      "bytes": 1419
+    },
+    {
+      "path": "examples/agent_mgf2_inverse.json",
+      "sha256": "64f1ff50e09832e45e797f8ba97c4553989f0a2a6e2153366ee0923bc9892ee9",
+      "bytes": 1437
+    },
+    {
+      "path": "examples/agent_readiness.json",
+      "sha256": "57568a8a9607961ea56e6413e62d182ef1cce0616bc3d3bdc51273a47cb700e9",
+      "bytes": 141
+    },
+    {
+      "path": "examples/bare_bk7.json",
+      "sha256": "1202c22f408f4ac3c5eae24660fd4f59b42c3560d10aca71ec19e6c195267b29",
+      "bytes": 686
+    },
+    {
+      "path": "examples/mgf2_bk7.json",
+      "sha256": "1625db90a7b6096e568d897ccb05e1e83bc8dee10e3a67f1e66e67571bcf1843",
+      "bytes": 789
+    },
+    {
+      "path": "examples/mgf2_infeasible.json",
+      "sha256": "87c0117818c435ac9311b621f565df4c60c656a0dc295699bfed5160678ddad6",
+      "bytes": 1136
+    },
+    {
+      "path": "examples/mgf2_inverse.json",
+      "sha256": "db51406d54791b2a54ebe7e263d5972bc1fe30f08f1aa57b33e35904cd459ee5",
+      "bytes": 1161
+    },
+    {
+      "path": "rd_agent/__init__.py",
+      "sha256": "0cb404ad29763a371799dc630a6bf55c5ac66c47b1990f428d3cb41e53efd525",
+      "bytes": 93
+    },
+    {
+      "path": "rd_agent/__main__.py",
+      "sha256": "343016988984758cb2b77212aeac81b640c6f907b6f62f923255d6a9c969d18e",
+      "bytes": 1816
+    },
+    {
+      "path": "rd_agent/acceptance.py",
+      "sha256": "231be0cf3c406f51003804829c1ed7a274a0fd3ca242342fd64ad7c1a5a54861",
+      "bytes": 12713
+    },
+    {
+      "path": "rd_agent/adapters.py",
+      "sha256": "ac0f3011cad0302185b1fa959f96687d190bc4b3c3029e89f2a80410f550b9fe",
+      "bytes": 3410
+    },
+    {
+      "path": "rd_agent/agent.py",
+      "sha256": "4b85da997a87d171b86209f6527a60fb25761e097d2cad89c9531928225c09cc",
+      "bytes": 8359
+    },
+    {
+      "path": "rd_agent/agent_cli.py",
+      "sha256": "b2ea98086c8d98b578c2e7abddc405e8fd12f8b279f3d6ebf8804ec4e417c5e9",
+      "bytes": 2276
+    },
+    {
+      "path": "rd_agent/contracts.py",
+      "sha256": "ed9340371a842d2173ffdc9936703d2a7c693add39b37692e7548cd34bdb1314",
+      "bytes": 5948
+    },
+    {
+      "path": "rd_agent/db_cli.py",
+      "sha256": "2e84b61154213335cee7ed86065a309a1331ba12174103a3102bbc5070104552",
+      "bytes": 1923
+    },
+    {
+      "path": "rd_agent/design_cli.py",
+      "sha256": "6f783edfffdd33fc37f4fdaf47861cbb8a34dd2c4a2af92e89cabc18b46455c7",
+      "bytes": 870
+    },
+    {
+      "path": "rd_agent/hydrogel.py",
+      "sha256": "4440ce738d08e6d80d0e51d2425c56e34bd7bfb77a5b7bcf08eab04f5e3d491f",
+      "bytes": 5303
+    },
+    {
+      "path": "rd_agent/hydrogel_cli.py",
+      "sha256": "cdb4c0c58a2c60b8951ac0ab914bfd198763976ab7313c3f5af16d89b6b67d7e",
+      "bytes": 601
+    },
+    {
+      "path": "rd_agent/hydrogel_replay.py",
+      "sha256": "92512438381cc7bb5ef77aa66e9df3f4d45f1cde1ffa37a94c62c6d0d3487362",
+      "bytes": 7153
+    },
+    {
+      "path": "rd_agent/launch.py",
+      "sha256": "4ce11da8a67fc20d6315986fcb4b4ca22c61496ed6f47407522969c6e381be50",
+      "bytes": 2985
+    },
+    {
+      "path": "rd_agent/llm_planner.py",
+      "sha256": "efd399d18982316fa6b8613057b85bdd85e8884b9447f8b3baea80fa9db7d7d7",
+      "bytes": 1794
+    },
+    {
+      "path": "rd_agent/optical_design.py",
+      "sha256": "cf077dec7074fd1aedc56cedc136ef1600e904edc9b74b18e4acea882575343e",
+      "bytes": 5458
+    },
+    {
+      "path": "rd_agent/optics.py",
+      "sha256": "8387512ac783285469051f2dcf2ff73806900bd9053a67aad8c678d2490c4ad2",
+      "bytes": 5467
+    },
+    {
+      "path": "rd_agent/optics_cli.py",
+      "sha256": "feb8dea7c0197a83590044d7a7baa7215f5b44f49f0eb591d58b98aa938b3b6c",
+      "bytes": 790
+    },
+    {
+      "path": "rd_agent/replay_cli.py",
+      "sha256": "cbc034648bfa0f299f5df313868dd85d78abadf304c271804441774b52d62ade",
+      "bytes": 2008
+    },
+    {
+      "path": "rd_agent/storage.py",
+      "sha256": "1b235e7c6bcd05479bff45e984c83e9fed4befce36c406183ed9e2e326dbced0",
+      "bytes": 6133
+    },
+    {
+      "path": "rd_agent/tools.py",
+      "sha256": "e439d8b9c509a20c26a1195b4c4d0eddb3cde3ce189c7c85af47067ebd0322dd",
+      "bytes": 3544
+    },
+    {
+      "path": "rd_agent/web_ui/app.js",
+      "sha256": "41b0b3f6d1f3d07ff97a7d09450aa430a961760a8cbdf9898e6152abf476660f",
+      "bytes": 12059
+    },
+    {
+      "path": "rd_agent/web_ui/index.html",
+      "sha256": "213cca113b3e301e5715b73724e2707684a0546fbf5db030462a526713192333",
+      "bytes": 2542
+    },
+    {
+      "path": "rd_agent/web_ui/style.css",
+      "sha256": "d46095e261a2e769d6f63034018dfb3173caa9290095e00b0efb242707cc4b13",
+      "bytes": 3357
+    },
+    {
+      "path": "rd_agent/workbench.py",
+      "sha256": "6d7e18332877936d28d89b233076cfd63d7bd3259044b84cd81256817bec5bb4",
+      "bytes": 8287
+    },
+    {
+      "path": "release_evidence/github_rc1/optical_inverse.json",
+      "sha256": "ba9d5bfe0fdeab15cd2d0767669ee7424fa16a7ea90587509b6912d4abb01c02",
+      "bytes": 67062
+    },
+    {
+      "path": "release_evidence/github_rc1/tests.txt",
+      "sha256": "20bbed6ad32eb6def56331085b21fd874d9361347a6fd60b1d8900875098a29c",
+      "bytes": 13453
+    },
+    {
+      "path": "release_evidence/v0_5_0/connector_reference_benchmark.json",
+      "sha256": "66482989e7b4864cbf20a5676503e76f6e12c517774a2fe6b6bde582ddd2d332",
+      "bytes": 1222
+    },
+    {
+      "path": "release_evidence/v0_6_0/connector_reference_replay.json",
+      "sha256": "e748a00f5387f7f6816b292882ff4b864e1642750ac8a87a1295ce263b8177f5",
+      "bytes": 2466
+    },
+    {
+      "path": "requirements-hydrogel.txt",
+      "sha256": "105a25c9a24a53a42b52ccc93f930e1ea4a88b42372d440ae7c1b82c3a8b2c64",
+      "bytes": 15
+    },
+    {
+      "path": "scripts/review_source_tables.py",
+      "sha256": "36a4a827c754176f272c86be219820c5a1b97dba4b2649ff0657df2247a20bd6",
+      "bytes": 2645
+    },
+    {
+      "path": "scripts/verify_workbench_browser.py",
+      "sha256": "f554c0cdffe03f707a6c81f00ee741b4ec4f7e1edb756bff780032d9be8fb532",
+      "bytes": 3458
+    },
+    {
+      "path": "tests/test_agent.py",
+      "sha256": "b5a20819d19ce3b403b3a521e23a05fa6e059bad94d1803a12517bd551e2cf7c",
+      "bytes": 7005
+    },
+    {
+      "path": "tests/test_contracts.py",
+      "sha256": "66e30f8d8a98d18b8545c8125a39289d4aad46245382b623744dcd72120914a1",
+      "bytes": 2649
+    },
+    {
+      "path": "tests/test_hydrogel.py",
+      "sha256": "ff675ec4ed63c59c45b1079296e595812c6c27587b36ca46fdb6cb1114b2a019",
+      "bytes": 2381
+    },
+    {
+      "path": "tests/test_hydrogel_replay.py",
+      "sha256": "b27028e922f3eb36a4c6928c14e591784e6afe2c23f3e920bca18a57eb103f7c",
+      "bytes": 4534
+    },
+    {
+      "path": "tests/test_integration.py",
+      "sha256": "7b3ee661e6b30dc33800a82a208c59cd1f53b5486baaa631fd0f73a0143aa2fb",
+      "bytes": 1457
+    },
+    {
+      "path": "tests/test_launch.py",
+      "sha256": "41c38fd1664145fa1d4d55bac965df40cfa6ecc25b3ea548f654894ef3e09af4",
+      "bytes": 2074
+    },
+    {
+      "path": "tests/test_optical_design.py",
+      "sha256": "5f5f731cd3ed066f65279d68c748d5ec24b65412271ff1cbc2734a766c1d139b",
+      "bytes": 4534
+    },
+    {
+      "path": "tests/test_optics.py",
+      "sha256": "e2f57f1de637eb827c243aa1b3f1e7aa7366a2be4da8d2c0c62ad6401a3b1644",
+      "bytes": 4716
+    },
+    {
+      "path": "tests/test_storage.py",
+      "sha256": "549ea2f534c26661ee093bf1e133aee2a33efe106b3feff3c7602d69eaf391a9",
+      "bytes": 6020
+    },
+    {
+      "path": "tests/test_workbench.py",
+      "sha256": "82fd65108218077a0fd9ef7850fadcba4e1b3e183b3fcb98006b6ccc204ab584",
+      "bytes": 5731
+    }
+  ]
+}

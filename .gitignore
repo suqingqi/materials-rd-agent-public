@@ -1,0 +1,31 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+audit*.json
+
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+
+# Downloaded third-party source data
+hydrogel_data/
+hydrogel_benchmark.json
+
+hydrogel_replay.json
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+workspace/
+acceptance_report*.json
+*.zip
+
+workspace_*.json
+
+/release_evidence/v0_6_0/connector_reference_replay.json

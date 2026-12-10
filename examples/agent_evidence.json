@@ -1,0 +1,8 @@
+{
+  "task_id": "evidence",
+  "request": "查询EVA5的文献数据",
+  "parameters": {
+    "sample_id": "EVA5",
+    "origin": "literature_reported"
+  }
+}

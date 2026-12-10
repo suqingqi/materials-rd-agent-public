@@ -1,0 +1,8 @@
+{
+  "task_id": "readiness",
+  "request": "LOI训练预审",
+  "parameters": {
+    "target": "loi",
+    "origin": "literature_reported"
+  }
+}
