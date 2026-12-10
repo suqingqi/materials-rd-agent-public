@@ -1,5 +1,7 @@
 # Materials R&D Agent
 
+![Materials R&D Agent — AI4S scientific research workbench](docs/demo/banner.svg)
+
 **AI4S research workbench for traceable scientific workflows** | Public RC · S5
 
 [![Regression tests](https://github.com/suqingqi/materials-rd-agent-public/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/suqingqi/materials-rd-agent-public/actions/workflows/tests.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -24,9 +26,16 @@ A local research workbench for evidence retrieval, bounded optical inverse desig
 |---:|---:|---:|---:|
 | 101 | 18 | 94 nm | 1.446% |
 
+![Optical inverse design case study: verified metrics and original workbench reflectance curve](docs/demo/optical-case.png)
+
+*Presentation graphic assembled from actual local workbench results (2026-12-10); the original chart is retained without redrawing the curve. Reflectance is calculated, not measured. The selected thickness minimizes the sampled mean reflectance on the specified discrete grid.*
+
+<details>
+<summary>Original execution screenshot / 原始运行结果</summary>
+
 ![Actual workbench output: 101 candidates, 18 feasible designs and 94 nm selected thickness](docs/demo/01-optical-results.png)
 
-*Actual local workbench execution, 2026-12-10. Reflectance is calculated, not measured. The selected thickness minimizes the sampled mean reflectance on the specified discrete grid.*
+</details>
 
 <details>
 <summary>Reflectance curves, model limitations and report export / 反射率曲线与报告导出</summary>
@@ -46,17 +55,7 @@ Removing the substrate from the public example leaves the request incomplete. Th
 
 ## Architecture / 工作流架构
 
-```mermaid
-flowchart TD
-    A[Research request] --> B[Strict / expanded rules]
-    B --> C{Validated inputs?}
-    C -->|Yes| D[Human review and approval]
-    C -->|No| E[Stop or optional LLM review suggestions]
-    E --> F[Human edits request]
-    F --> A
-    D --> G[Deterministic optical calculation and grid search]
-    G --> H[Traceable report / no feasible design]
-```
+![Rule-first scientific agent architecture, approval and optional review branch](docs/demo/architecture.svg)
 
 An incomplete or unsupported request must not silently become an executable task. Optional LLM review suggestions do not authorize unverified tasks.
 
